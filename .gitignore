@@ -1,0 +1,36 @@
+// This file allows you to configure ESLint according to your project's needs, so that you
+// can control the strictness of the linter, the plugins to use, and more.
+
+// For more information about configuring ESLint, visit https://eslint.org/docs/user-guide/configuring/
+
+module.exports = [
+    {
+        rules: {}
+    }
+];
+
+# Visual Studio files
+.vs/
+**/.vs/
+*.vsidx
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+[Xx]64/
+[Xx]86/
+[Bb]uild/
+bld/
+[Bb]in/
+[Oo]bj/
+
+# NuGet packages
+*.nupkg
+*.nuget.props
+*.nuget.targets
